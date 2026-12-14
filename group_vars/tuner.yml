@@ -1,4 +1,7 @@
 ---
+# Design values for every tuner Pi. Per-host secrets (address, user,
+# become password, MACs) live in the vault-encrypted host_vars/<host>.yml.
+
 # Uplink via onboard ethernet
 tuner_uplink_interface: eth0
 
